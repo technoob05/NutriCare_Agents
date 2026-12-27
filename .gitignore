@@ -43,3 +43,7 @@ next-env.d.ts
 .genkit/*
 
 .env
+
+# local credentials, never commit
+google-credentials.txt
+google-credentials.json

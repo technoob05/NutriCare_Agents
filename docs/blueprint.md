@@ -2,7 +2,7 @@
 
 ## Core Features:
 
-- Preference Gathering: Chatbot interface to gather user preferences (daily or weekly menu). Uses Gemini API Key (AIzaSyCwg1omBoK9kSWwmjJ3BWFb0CO7oEAAJVU) to parse requests.
+- Preference Gathering: Chatbot interface to gather user preferences (daily or weekly menu). Uses Gemini API Key (<GEMINI_API_KEY from .env>) to parse requests.
 - Menu Generation: Generates a menu based on user preferences (daily/weekly) using a planning agent. The LLM uses tool use to integrate Google Search results for grounding of information. Uses google-adk for dev.
 - Menu Display: Displays the generated menu in a user-friendly, interactive format. Each meal includes preparation instructions, ingredient list, and estimated cost.
 - Feedback Collection: Allows users to provide feedback on generated menus.
@@ -48,7 +48,7 @@ for each in response.candidates[0].content.parts:
 
 # To get grounding metadata as web content.
 print(response.candidates[0].grounding_metadata.search_entry_point.rendered_content) 
-Dùng API KEY của gemeni : AIzaSyCwg1omBoK9kSWwmjJ3BWFb0CO7oEAAJVU
+Dùng API KEY của gemeni : <GEMINI_API_KEY from .env>
 Bối cảnh: Bạn đang phát triển một hệ thống recommendation chuyên về ẩm thực và sức khỏe cho người Việt, tập trung vào món ăn Việt. Hệ thống đã có sẵn output từ Recommendation System với khoảng 50–100 món ăn được sắp xếp theo điểm số và được nhóm theo các bữa: sáng, trưa, chiều, tối. Mỗi món ăn bao gồm các thông tin chi tiết như: cách chế biến, danh sách nguyên liệu (từ dạng tổng quát như “thịt gà” đến chi tiết như lượng sodium, carbohydrate), và cả giá tiền.
 Nhiệm vụ: Xây dựng một hệ thống web sử dụng kiến trúc Multiple Agents với giao diện chat bot, nhằm cung cấp trải nghiệm tương tác và thân thiện cho người dùng, đặc biệt là những người mới bắt đầu. Hệ thống cần thực hiện các chức năng sau:
 Tùy chọn Thực Đơn:
